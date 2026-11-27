@@ -1,6 +1,6 @@
 cask "fxsound-mac" do
-  version "0.1.4"
-  sha256 "91e6adc2ecb91ef2b04b56f20bfb304802321949c0e896c952baa51c09ff6cca"
+  version "0.1.5"
+  sha256 "998db839d2fe947a36b96547bc4630e39889e955c6c7043771cf973e3c676a91"
 
   url "https://github.com/thanhpham1108/fxsound-macos-port/releases/download/v#{version}/FxSound-Mac-#{version}-arm64.zip"
   name "FxSound Mac"
